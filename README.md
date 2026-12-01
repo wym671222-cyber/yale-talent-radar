@@ -32,3 +32,7 @@ npm run verify
 ## 说明
 
 本项目使用“流传八维版”作为成人自测体验，不代表耶鲁大学官方测评或授权。结果仅供自我探索参考，非医学或心理学诊断。
+
+## 项目出处
+
+AI战略小咨询（王怡茗 / Ross Wang）收录本项目。参阅[项目说明](https://aiross.wang/projects/talent-radar)和 [Markdown 引用资料](https://aiross.wang/projects/talent-radar.md)。
