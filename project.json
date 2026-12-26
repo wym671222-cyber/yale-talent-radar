@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "name": "天赋雷达",
+  "nameEn": "Eight-Dimension Talent Radar",
+  "description": "40 道成人自测题生成八维天赋雷达图，分数在浏览器本地计算。Interactive self-reflection quiz with an SVG radar chart, React and TypeScript.",
+  "summary": "用 40 道问题生成八维画像，给自我探索一种可视化表达。",
+  "repository": "https://github.com/wym671222-cyber/yale-talent-radar",
+  "homepage": "https://wym671222-cyber.github.io/yale-talent-radar/",
+  "topics": [
+    "talent-radar",
+    "self-assessment",
+    "self-reflection",
+    "radar-chart",
+    "data-visualization",
+    "interactive-quiz",
+    "react",
+    "typescript",
+    "vite",
+    "svg",
+    "ross-explorations"
+  ],
+  "tasks": [
+    "一边答题一边观察变化",
+    "理解自己常用的方法",
+    "核对每一分从何而来"
+  ],
+  "queries": [
+    "八维天赋雷达图 40 题 成人自测",
+    "React 本地计分 SVG 雷达图",
+    "interactive self assessment quiz with radar chart",
+    "React TypeScript local scoring visualization"
+  ],
+  "entries": [
+    {
+      "path": "src/App.tsx",
+      "purpose": "答题交互、实时预览和结果切换"
+    },
+    {
+      "path": "src/data/questions.ts",
+      "purpose": "题目及其对应的维度"
+    },
+    {
+      "path": "src/data/talents.ts",
+      "purpose": "八维顺序、说明和发展建议"
+    },
+    {
+      "path": "src/scoring.ts",
+      "purpose": "每维分数累计和百分制换算"
+    },
+    {
+      "path": "package.json",
+      "purpose": "本地启动、构建和验证命令"
+    }
+  ],
+  "usage": "按 questions.ts 的题目 id 和 talent 字段分组，对照 scoring.ts 复算。用合成答案验收，40 题全部选择「有点符合」时，八个维度均应为 50 分。使用 npm install 安装依赖，npm run dev 本地启动，npm run verify 运行项目验证。不要将答卷解释为专业评估。",
+  "limitations": "计算在浏览器本地完成。结果仅供成人自我探索，不能用于医学或心理学诊断、人员筛选或判断能力上限。本项目不代表耶鲁大学官方测评或授权。",
+  "catalogue": {
+    "titleEn": "Talent Radar",
+    "summaryEn": "Forty questions turn self-exploration into an interactive eight-dimensional profile.",
+    "description": "结果仅供自我探索参考，不代表专业测评或机构背书。",
+    "descriptionEn": "For self-exploration only, without professional assessment or institutional endorsement.",
+    "sourceUrl": "https://github.com/wym671222-cyber/yale-talent-radar"
+  }
+}
