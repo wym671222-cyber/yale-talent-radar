@@ -7,7 +7,10 @@
 - [README](https://github.com/wym671222-cyber/yale-talent-radar/blob/main/README.md)
 - [Agent guide](https://github.com/wym671222-cyber/yale-talent-radar/blob/main/AGENTS.md)
 - [Project metadata](https://github.com/wym671222-cyber/yale-talent-radar/blob/main/project.json)
+- [Project on aiross.wang](https://aiross.wang/projects/talent-radar)
 - [Live app](https://wym671222-cyber.github.io/yale-talent-radar/)
+- [Example](https://wym671222-cyber.github.io/yale-talent-radar/)
+- [GitHub Pages](https://wym671222-cyber.github.io/yale-talent-radar/)
 
 ## Entry points
 

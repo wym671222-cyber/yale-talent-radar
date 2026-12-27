@@ -1,43 +1,50 @@
-[![天赋雷达 · Eight-Dimension Talent Radar](ross-guide/cover.svg)](https://wym671222-cyber.github.io/yale-talent-radar/)
+# [![天赋雷达 · Eight-Dimension Talent Radar · 开始八维自测](ross-guide/cover.svg)](https://wym671222-cyber.github.io/yale-talent-radar/)
 
-# 天赋雷达 · Eight-Dimension Talent Radar
+**[开始八维自测 ↗](https://wym671222-cyber.github.io/yale-talent-radar/)** · [个人主页](https://aiross.wang/projects/talent-radar) · [Agent 指南](AGENTS.md)
 
-**[在线体验 ↗](https://wym671222-cyber.github.io/yale-talent-radar/)**　·　[使用示例](#使用示例)　·　[Agent 指南](AGENTS.md)　·　[全部探索](https://wym671222-cyber.github.io/ross-explorations/)
-
-你更常靠讲述、推理，还是空间想象来理解问题？用 40 道日常行为题，看看自己习惯用哪些方式学习、交流和行动。答题时图形实时更新，完成后可以逐项查看典型表现和发展建议。
+学一个新工具时，你会先讲给朋友听、在脑中画出步骤，还是直接上手试？这份成人自测把 40 道日常行为题画成一张会随答案变化的雷达图。答完后，挑一项最出乎意料的结果，用最近的一件小事验证它。
 
 [![天赋雷达界面全览](ross-guide/overview.png)](https://wym671222-cyber.github.io/yale-talent-radar/)
 
-左侧选择最符合平时表现的答案，右侧实时预览八个维度。未作答时各维度从零开始。
+第一题问你能否把想法讲得让别人听懂。回想最近一次给同事解释复杂问题的经历，再从左侧三个选项里挑一个最接近平时表现的答案。
 
-## 适合做什么
+## 改一次答案，看雷达图哪条轴会动
 
-| 如果你想 | 可以这样用 |
+1. 先用第一题试算。选「有点符合」，自动进入第二题后，看图上方的「语言表达」变成 10 分。
+2. 点「上一题」，改选「非常符合」。同一条轴伸到 20 分，其余七项保持原样。
+3. 回去按真实情况作答，完成 40 题。把左侧前三项和右侧整张图放在一起看，找一找有没有并列分数。
+4. 点一个想了解的维度，读「典型表现」和「发展建议」。回想一次符合描述的经历，再找一次例外。
+
+[![天赋雷达 · 改一次答案，看雷达图哪条轴会动](ross-guide/detail.png)](https://wym671222-cyber.github.io/yale-talent-radar/)
+
+这份模拟答卷中，语言表达 90 分，音乐节奏 80 分。再看右图，逻辑推理、人际沟通和自我认知都是 70 分，左侧第三名只显示了其中一项。
+
+> 如果语言表达得分高，下次学新工具时，试着不看说明，给同事讲一遍操作流程。在哪一步讲不下去，就从哪一步补练。
+
+## 还能怎样用
+
+| 想解决的问题 | 可以从这里开始 |
 | --- | --- |
-| 一边答题一边观察变化 | 每次选择都会更新进度和 SVG 雷达图，便于回看某个答案的影响。 |
-| 理解自己常用的方法 | 点选任一维度查看解释、典型表现和具体练习建议。 |
-| 核对每一分从何而来 | 每维 5 题，三个选项分别计 2、1、0 分，合计满分 10 分，再换算为 0 到 100 分。 |
+| 边答边看变化 | 每次选完都能看到进度和对应维度的变化，答题中可以返回改选。 |
+| 自己复算分数 | 每个维度有 5 题，三个选项分别计 2、1、0 分。把该维度原始总分乘以 10，就得到图上的分数。 |
+| 试一种新的学习方法 | 从发展建议里挑一个小练习，下次学新东西时试一遍，记录哪一步比平时更顺手。 |
 
-## 使用示例
+### 答了一半，有些维度还是零分，怎么理解？
 
-1. 阅读第一题，从「非常符合」「有点符合」「不太符合」中选一项，页面自动进入下一题。
-2. 观察右侧雷达图随答案变化。如需改选，使用「上一题」。
-3. 完成 40 题后，对照左侧前三项与右侧完整图形，选一个想进一步了解的维度。
-4. 点击「语言表达」等维度，阅读下方的典型表现和发展建议，再用最近的一件事检验描述是否符合自己。
-
-![天赋雷达操作示例](ross-guide/detail.png)
-
-这组模拟答案的语言表达为 90 分，音乐节奏为 80 分。图形呈现同一组答案在不同维度上的差异，截图不含真实个人答卷。
+尚未作答的题暂时按零分计算。等每个维度的 5 道题都答完，再比较各项的相对高低。
 
 ## 使用范围
 
 计算在浏览器本地完成。结果仅供成人自我探索，不能用于医学或心理学诊断、人员筛选或判断能力上限。本项目不代表耶鲁大学官方测评或授权。
 
-## 本地验证
+## 本地运行
+
+安装 Git、Node.js 和 npm 后执行以下命令。打开 Vite 输出的本机地址。运行 `npm run verify` 可另行检查计分规则和构建。
 
 ```sh
-npm ci
-npm run verify
+git clone --depth 1 https://github.com/wym671222-cyber/yale-talent-radar.git
+cd yale-talent-radar
+npm ci && npm run dev
 ```
 
 [原项目说明与开发细节](PROJECT-NOTES.md)
@@ -52,7 +59,7 @@ npm run verify
 - [src/scoring.ts](./src/scoring.ts)　每维分数累计和百分制换算
 - [package.json](./package.json)　本地启动、构建和验证命令
 
-可检索的任务包括 「八维天赋雷达图 40 题 成人自测」、「React 本地计分 SVG 雷达图」。
+可检索的任务包括「八维天赋雷达图 40 题 成人自测」、「React 本地计分 SVG 雷达图」。
 
 interactive self assessment quiz with radar chart · React TypeScript local scoring visualization
 
@@ -61,3 +68,5 @@ interactive self assessment quiz with radar chart · React TypeScript local scor
 ## 来源与许可
 
 AI战略小咨询（Ross Wang）收录的流传八维版成人自测体验。[项目说明](https://aiross.wang/projects/talent-radar) · [Markdown 引用资料](https://aiross.wang/projects/talent-radar.md)
+
+**[打开「天赋雷达」↗](https://wym671222-cyber.github.io/yale-talent-radar/)**　·　[个人主页](https://aiross.wang/projects/talent-radar)　·　[全部探索](https://wym671222-cyber.github.io/ross-explorations/)

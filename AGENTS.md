@@ -11,7 +11,7 @@ Eight-Dimension Talent Radar · 40 道成人自测题生成八维天赋雷达图
 
 ## 入口与定位
 
-[在线项目](https://wym671222-cyber.github.io/yale-talent-radar/)　·　[机器可读清单](project.json)
+[个人主页](https://aiross.wang/projects/talent-radar)　·　[在线项目](https://wym671222-cyber.github.io/yale-talent-radar/)　·　[示例](https://wym671222-cyber.github.io/yale-talent-radar/)　·　[机器可读清单](project.json)
 
 - [src/App.tsx](./src/App.tsx)　答题交互、实时预览和结果切换
 - [src/data/questions.ts](./src/data/questions.ts)　题目及其对应的维度
@@ -23,10 +23,10 @@ Eight-Dimension Talent Radar · 40 道成人自测题生成八维天赋雷达图
 
 按 questions.ts 的题目 id 和 talent 字段分组，对照 scoring.ts 复算。用合成答案验收，40 题全部选择「有点符合」时，八个维度均应为 50 分。使用 npm install 安装依赖，npm run dev 本地启动，npm run verify 运行项目验证。不要将答卷解释为专业评估。
 
-1. 阅读第一题，从「非常符合」「有点符合」「不太符合」中选一项，页面自动进入下一题。
-2. 观察右侧雷达图随答案变化。如需改选，使用「上一题」。
-3. 完成 40 题后，对照左侧前三项与右侧完整图形，选一个想进一步了解的维度。
-4. 点击「语言表达」等维度，阅读下方的典型表现和发展建议，再用最近的一件事检验描述是否符合自己。
+1. 先用第一题试算。选「有点符合」，自动进入第二题后，看图上方的「语言表达」变成 10 分。
+2. 点「上一题」，改选「非常符合」。同一条轴伸到 20 分，其余七项保持原样。
+3. 回去按真实情况作答，完成 40 题。把左侧前三项和右侧整张图放在一起看，找一找有没有并列分数。
+4. 点一个想了解的维度，读「典型表现」和「发展建议」。回想一次符合描述的经历，再找一次例外。
 
 ## 边界
 

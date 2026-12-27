@@ -5,7 +5,11 @@
   "description": "40 道成人自测题生成八维天赋雷达图，分数在浏览器本地计算。Interactive self-reflection quiz with an SVG radar chart, React and TypeScript.",
   "summary": "用 40 道问题生成八维画像，给自我探索一种可视化表达。",
   "repository": "https://github.com/wym671222-cyber/yale-talent-radar",
-  "homepage": "https://wym671222-cyber.github.io/yale-talent-radar/",
+  "homepage": "https://aiross.wang/projects/talent-radar",
+  "projectPage": "https://aiross.wang/projects/talent-radar",
+  "liveDemo": "https://wym671222-cyber.github.io/yale-talent-radar/",
+  "example": "https://wym671222-cyber.github.io/yale-talent-radar/",
+  "githubPages": "https://wym671222-cyber.github.io/yale-talent-radar/",
   "topics": [
     "talent-radar",
     "self-assessment",
@@ -20,9 +24,9 @@
     "ross-explorations"
   ],
   "tasks": [
-    "一边答题一边观察变化",
-    "理解自己常用的方法",
-    "核对每一分从何而来"
+    "边答边看变化",
+    "自己复算分数",
+    "试一种新的学习方法"
   ],
   "queries": [
     "八维天赋雷达图 40 题 成人自测",
